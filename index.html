@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anvesha Yadav, AI and full-stack work</title>
+<meta name="description" content="Anvesha Yadav builds health AI that runs offline on phones and full-stack apps that stay up. Projects, lab work and a published paper.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="page.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" data-nav>
+  <a class="nav-name" href="#top">Anvesha Yadav</a>
+  <nav aria-label="Sections">
+    <ul class="nav-links">
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#labs">Labs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="torch-toggle" type="button" aria-pressed="false" data-torch-toggle>
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 2h6l-1 7h3l-7 13 1-9H7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    <span data-torch-label>Lights off</span>
+  </button>
+</header>
+
+<main id="main">
+
+<!-- Hero: Watermelon UI style landing, pond ripple floor in 3D -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="pond-floor" aria-hidden="true"><canvas class="pond" data-pond data-pond-auto="1"></canvas></div>
+  <div class="hero-inner" data-parallax>
+    <h1 id="hero-title" class="hero-title" data-words>AI that fits in your pocket.</h1>
+    <p class="lead hero-lead" data-depth="20">I’m Anvesha, building offline health AI and apps that stay up.</p>
+    <div class="ask" data-depth="40">
+      <p class="ask-line" aria-live="off"><span class="ask-prompt" aria-hidden="true">&gt;</span> <span data-typed>how does the BP app work offline?</span><span class="caret" aria-hidden="true"></span></p>
+      <ul class="ask-chips" aria-label="Jump to a project">
+        <li><a class="chip" href="#p-bp">BP app</a></li>
+        <li><a class="chip" href="#p-promoai">PromoAI</a></li>
+        <li><a class="chip" href="#p-asha">ASHA</a></li>
+        <li><a class="chip" href="#p-mandi">Mandi</a></li>
+      </ul>
+    </div>
+    <div class="hero-actions" data-depth="30">
+      <a class="btn btn-accent" href="#pour">See the work</a>
+      <a class="btn btn-ghost" href="https://github.com/Anveshayadav28">GitHub profile</a>
+    </div>
+  </div>
+  <p class="hero-hint" aria-hidden="true">Tap the water. Then scroll to pour.</p>
+</section>
+
+<!-- Pour Scroll: the page fills as you scroll -->
+<section class="pour" id="pour" aria-label="Three numbers from my work" data-pour>
+  <div class="pour-stage">
+    <canvas class="pour-canvas" aria-hidden="true" data-pour-canvas></canvas>
+    <ol class="pour-lines">
+      <li class="pour-line" data-at="0.18"><span class="num">96.58%</span> accuracy on retinal scans with RetinaSense.</li>
+      <li class="pour-line" data-at="0.42"><span class="num">30+</span> REST routes behind Mandi, shipped to EC2 by GitHub Actions.</li>
+      <li class="pour-line" data-at="0.66">One paper in IJSRMES on reading blood pressure from a phone camera.</li>
+      <li class="pour-line pour-last" data-at="0.88">Now the work.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- Projects: React Bits tilted + spotlight cards -->
+<section class="work" id="work" aria-labelledby="work-title">
+  <div class="container">
+    <h2 id="work-title" class="float-title" data-float>Six things I built</h2>
+    <ul class="cards">
+      <li class="card" id="p-promoai" data-card>
+        <div class="card-body">
+          <div class="card-shot" data-layer="30"><img src="promoai.jpg" alt="PromoAI home screen, showing a video being cut into short promo clips" width="1160" height="540" loading="lazy"></div>
+          <h3 data-layer="50">PromoAI</h3>
+          <p data-layer="25">Turns a long video into ranked promo clips of 20 to 60 seconds. An LLM proposes the cuts and rule checks keep them honest.</p>
+          <p class="stack" data-layer="15">LLM, rule checks, Render</p>
+          <p class="links" data-layer="35"><a href="https://promoai-zbl2.onrender.com">Live site</a></p>
+        </div>
+      </li>
+      <li class="card" id="p-asha" data-card>
+        <div class="card-body">
+          <h3 data-layer="50">ASHA</h3>
+          <p data-layer="25">A career assistant built on a LangChain agent with five tools, RAG over ChromaDB, a web search fallback and resume reading.</p>
+          <p class="stack" data-layer="15">React, Node, Firebase, LangChain</p>
+          <p class="links" data-layer="35"><a href="https://asha-career-ai.netlify.app">Live site</a> <a href="https://github.com/Anveshayadav28/ASHA">Code</a></p>
+        </div>
+      </li>
+      <li class="card" id="p-mandi" data-card>
+        <div class="card-body">
+          <h3 data-layer="50">Mandi</h3>
+          <p data-layer="25">A marketplace with 30+ REST routes, JWT sign-in and Razorpay, running in three Docker containers that GitHub Actions deploys to EC2.</p>
+          <p class="stack" data-layer="15">Express, MongoDB, React, Nginx, Docker</p>
+          <p class="links" data-layer="35"><a href="https://github.com/Anveshayadav28/MANDI">Code</a></p>
+        </div>
+      </li>
+      <li class="card" id="p-bp" data-card>
+        <div class="card-body">
+          <h3 data-layer="50">Cuffless BP app</h3>
+          <p data-layer="25">Reads blood pressure risk from a phone camera’s PPG signal with an INT8 TFLite model, fully offline. Published in IJSRMES.</p>
+          <p class="stack" data-layer="15">Android, TFLite, signal processing</p>
+          <p class="links" data-layer="35"><a href="https://github.com/Anveshayadav28/Hypertension_App">Code</a></p>
+        </div>
+      </li>
+      <li class="card" id="p-sickle" data-card>
+        <div class="card-body">
+          <h3 data-layer="50">Sickle cell screening</h3>
+          <p data-layer="25">A Flutter app that checks blood smear images on the device itself, with YOLOv8, EfficientNet-B0 and an LSTM.</p>
+          <p class="stack" data-layer="15">Flutter, TFLite, ONNX</p>
+        </div>
+      </li>
+      <li class="card" id="p-retina" data-card>
+        <div class="card-body">
+          <h3 data-layer="50">RetinaSense</h3>
+          <p data-layer="25">Finds retinal disease in fundus images at 96.58% accuracy, with EfficientNet-B4, a BiLSTM and U-Net.</p>
+          <p class="stack" data-layer="15">PyTorch, EfficientNet, U-Net</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- Labs: flashlight reveal -->
+<section class="labs" id="labs" aria-labelledby="labs-title" data-lamp>
+  <div class="container">
+    <h2 id="labs-title" class="float-title" data-float>In the lab, after dark</h2>
+    <p class="labs-hint">Move your light over the page to read it.</p>
+    <div class="lamp">
+      <ol class="lab-rows lamp-dim">
+        <li class="lab" tabindex="0">
+          <p class="lab-when">Apr to Jul 2026</p>
+          <h3>IIT Bhilai, Optics Research Lab</h3>
+          <p>Research intern with Dr. Praveen Kumar, working on LCPLE.</p>
+        </li>
+        <li class="lab" tabindex="0">
+          <p class="lab-when">Jun to Aug 2025</p>
+          <h3>IIIT Naya Raipur</h3>
+          <p>Research intern with Dr. Anurag Singh. Built the PPG signal pipeline and the Android TFLite app that became my paper.</p>
+        </li>
+        <li class="lab" tabindex="0">
+          <p class="lab-when">Nov to Dec 2026</p>
+          <h3>IJSRMES, Vol. 1, Issue 5</h3>
+          <p>Design of an Android-Based Cuffless Blood Pressure and Hypertension Monitoring System Using Smartphone PPG, pages 272 to 276.</p>
+        </li>
+      </ol>
+      <ol class="lab-rows lamp-lit" aria-hidden="true" data-lamp-lit></ol>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer: pond again, contact -->
+<footer class="foot" id="contact" aria-labelledby="foot-title">
+  <canvas class="pond pond-foot" aria-hidden="true" data-pond></canvas>
+  <div class="container foot-inner">
+    <h2 id="foot-title" class="float-title" data-float>Let’s build something people can hold.</h2>
+    <p class="lead">Open to AI and ML, software and research roles.</p>
+    <div class="hero-actions">
+      <a class="btn btn-accent" href="mailto:anveshayadav396@gmail.com">Email me</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/anvesha-yadav-51389b298/">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/Anveshayadav28">GitHub</a>
+      <a class="btn btn-ghost" href="https://anvesha-portfolio-woad.vercel.app">Portfolio</a>
+    </div>
+  </div>
+</footer>
+
+<div class="torch" aria-hidden="true" data-torch></div>
+<script src="app.js" defer></script>
+</body>
+</html>
